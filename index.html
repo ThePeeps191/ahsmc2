@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AHSMC Round 2 Practice</title>
+<meta name="description" content="Practise every available Alberta High School Mathematics Competition Round 2 (Part II) problem, take timed mock papers, and track your progress across devices.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<script>
+  // Set the theme before anything paints, so a dark-mode visit doesn't flash white.
+  try { const t = (JSON.parse(localStorage.getItem('ahsmc2:local') || '{}').theme); document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) { document.documentElement.dataset.theme = 'light'; }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/"><span class="logo" aria-hidden="true">Σ</span><span><b>AHSMC</b> Round 2</span></a>
+    <nav class="nav" id="nav">
+      <a href="#/browse" data-nav="browse">Browse</a>
+      <a href="#/papers" data-nav="papers">Papers</a>
+      <a href="#/mock" data-nav="mock">Mock Round 2</a>
+      <a href="#/progress" data-nav="progress">Progress</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+    <div class="top-right">
+      <a class="mock-pill" id="mock-pill" href="#/mock/run" hidden></a>
+      <a class="sync-badge" href="#/progress?sync" title="Sync across devices"><small id="sync-status" hidden></small></a>
+      <button type="button" class="btn ghost sm" id="random-btn" title="Random problem you haven't solved (R)">Random</button>
+      <button type="button" class="btn ghost sm icon" id="theme-btn" title="Light or dark" aria-label="Switch between light and dark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg></button>
+      <button type="button" class="btn ghost sm icon menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="wrap" tabindex="-1"></main>
+
+<!-- The sync panel lives here and is moved into the Progress page while it is shown, so it is never re-created. -->
+<div id="sync-home" hidden><div id="sync-panel"></div></div>
+
+<footer class="foot wrap">
+  <p>Problems © the Alberta High School Mathematics Competition Board, copied from the <a href="https://www.ualberta.ca/en/mathematical-and-statistical-sciences/outreach/alberta-high-school-math-competition/past-questions-solutions.html" target="_blank" rel="noopener">official archive</a> for practice. This site is unofficial.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script src="gist-sync.js"></script>
+<script src="data/problems.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

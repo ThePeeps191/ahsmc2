@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 154" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#000">
+  <!-- Redrawn from the 2021/22 Part II paper: an L-shaped tromino, and a 7 by 9 grid with one tromino shaded. -->
+  <text x="8" y="26">L-shaped tromino:</text>
+  <g stroke="#000" stroke-width="1">
+    <rect x="124" y="8" width="13" height="13" fill="#c6f7c6"/>
+    <rect x="137" y="8" width="13" height="13" fill="#c6f7c6"/>
+    <rect x="124" y="21" width="13" height="13" fill="#c6f7c6"/>
+  </g>
+  <text x="8" y="117">A 7 by 9 grid:</text>
+  <g transform="translate(124 56)">
+    <rect x="91" y="0" width="13" height="13" fill="#c6f7c6"/>
+    <rect x="104" y="0" width="13" height="13" fill="#c6f7c6"/>
+    <rect x="104" y="13" width="13" height="13" fill="#c6f7c6"/>
+    <g stroke="#000" stroke-width="1" fill="none">
+      <rect x="0" y="0" width="117" height="91"/>
+      <path d="M13 0V91M26 0V91M39 0V91M52 0V91M65 0V91M78 0V91M91 0V91M104 0V91"/>
+      <path d="M0 13H117M0 26H117M0 39H117M0 52H117M0 65H117M0 78H117"/>
+    </g>
+  </g>
+</svg>
