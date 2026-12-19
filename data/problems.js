@@ -181,6 +181,21 @@ $$(x-y)(y-z)(z-x)=x+4y+7z.$$` },
     ],
   },
   {
+    year: 2015, season: '2014/15', date: 'February 4, 2015',
+    source: 'https://web.archive.org/web/20150909210645/http://www.math.ualberta.ca/~ahsmc/1415part2Problems.pdf',
+    problems: [
+      { topic: 'N', text: String.raw`Find the number of isosceles triangles of perimeter 2015 such that all three sides are **odd** integers.` },
+      { topic: 'N', text: String.raw`Find all pairs $(m,n)$ of positive integers such that $m^3-n^3=5mn+43$.` },
+      { topic: 'A', text: String.raw`Let $f:[0,4]\to[0,\infty)$ be such that $f(4)=2$ and $f(x+y)\ge f(x)+f(y)$ for any real numbers $x$ and $y$ in the closed interval $[0,4]$ such that $x+y\le 4$.
+(a) Suppose that $0\le x\le y\le 4$. Show that $f(y)\ge f(x)$.
+(b) Show that $f(x)\le x$ for any $x$ in $[0,4]$.` },
+      { topic: 'G', text: String.raw`$E$ and $F$ are points on the sides $CA$ and $AB$, respectively, of an equilateral triangle $ABC$ such that $EF$ is parallel to $BC$. $G$ is the intersection point of medians in triangle $AEF$ and $M$ a point on the segment $BE$. Prove that $\angle MGC=60^\circ$ if and only if $M$ is the midpoint of $BE$.` },
+      { topic: 'N', text: String.raw`Karys is helping her father move basketballs from his car to the gymnasium. She carries either 3 or 4 basketballs each trip, while her father carries 6 or 7 basketballs each trip. Altogether Karys makes 15 more trips and carries 15 fewer basketballs than her father.
+(a) Determine the minimum number of basketballs that Karys carries.
+(b) Determine the maximum number of basketballs that Karys carries.` },
+    ],
+  },
+  {
     year: 2014, season: '2013/14', date: 'February 2014',
     source: 'https://drive.google.com/file/d/193RSoU7JlSj-O9EixBMM_ZCC2eTHLUmk/view',
     problems: [
@@ -192,6 +207,86 @@ $$(x-y)(y-z)(z-x)=x+4y+7z.$$` },
 (b) Prove that if $p(0)=8$, then $p(x)$ does not have an integral root.` },
       { topic: 'C', text: String.raw`On a $2\times n$ board, you start from the square at the bottom left corner. You are allowed to move from square to adjacent square, with no diagonal moves, and each square must be visited at most once. Moreover, two squares visited on the path may not share a common edge unless you move directly from one of them to the other. We consider two types of paths, those ending on the square at the top right corner and those ending on the square at the bottom right corner. The diagram below shows that there are 4 paths of each type when $n=4$. Prove that the numbers of these two types of paths are the same for $n=2014$.`,
         fig: [{ src: 'img/2014-p5.png', alt: 'The eight paths on a 2 by 4 board: four ending at the top right corner and four ending at the bottom right corner', w: 640 }] },
+    ],
+  },
+  {
+    year: 2013, season: '2012/13', date: 'February 6, 2013',
+    source: 'https://web.archive.org/web/20151017125613/http://www.math.ualberta.ca/~ahsmc/papers/part2-13.pdf',
+    problems: [
+      { topic: 'N', text: String.raw`Determine all pairs of positive integers $(a,b)$ with $a\le b$ such that
+$$\left(a+\frac{6}{b}\right)\left(b+\frac{6}{a}\right)=25.$$` },
+      { topic: 'N', text: String.raw`A set $S$ of positive integers is called *perfect* if any two integers in $S$ have no common divisors greater than 1. Candy wants to build a perfect set of numbers between 1 and 20 inclusive, in such a way that her set contains as many numbers as possible.
+(a) How many elements will her set have?
+(b) How many different such sets can she build?` },
+      { topic: 'C', text: String.raw`Randy plots a point $A$. Then he starts drawing some rays starting at $A$, so that all the angles he gets are integral multiples of $10^\circ$. What is the largest number of rays he can draw so that all the angles at $A$ between the rays are unequal, including all angles between non-adjacent rays?` },
+      { topic: 'G', text: String.raw`In a convex pentagon of perimeter 10, each diagonal is parallel to one of the sides. Find the sum of the lengths of its diagonals.` },
+      { topic: 'A', text: String.raw`Find all integers $r>s>t$ and all quadratic polynomials of the form $f(x)=x^2+bx+c$ such that $b$ and $c$ are integers, $r+t=2s$, $f(r)=1$, $f(s)=b$ and $f(t)=c$.` },
+    ],
+  },
+  {
+    year: 2012, season: '2011/12', date: 'February 1, 2012',
+    source: 'https://web.archive.org/web/20130124010044/http://www.math.ualberta.ca:80/~ahsmc/papers/part2-12.pdf',
+    problems: [
+      { topic: 'A', text: String.raw`A rectangular lawn is uniformly covered by grass of constant height. Andy's mower cuts a strip of grass 1 metre wide. He mows the lawn using the following pattern. First he mows the grass in the rectangular “ring” $A_1$ of width 1 metre running around the edge of the lawn, then he mows the 1-metre-wide ring $A_2$ inside the first ring, then the 1-metre-wide ring $A_3$ inside $A_2$, and so on until the entire lawn is mowed. Andy starts with an empty grass bag. After he mows the first three rings, the grass bag on his mower is exactly full, so he empties it. After he mows the next four rings, the grass bag is exactly full again. Find, in metres, all possible values of the perimeter of the lawn.`,
+        fig: [{ src: 'img/2012-p1.png', alt: 'A rectangular lawn divided into nested rectangular rings, the outer four labelled A1, A2, A3 and A4', w: 330 }] },
+      { topic: 'G', text: String.raw`In the quadrilateral $ABCD$, $AB$ is parallel to $DC$. Prove that $\dfrac{PA}{PB}=\left(\dfrac{PD}{PC}\right)^2$, where $P$ is a point on the side $AB$ such that $\angle DAB=\angle DPC=\angle CBA$.` },
+      { topic: 'N', text: String.raw`A positive integer is said to be *special* if it can be written as the sum of the square of an integer and a prime number. For example, 101 is special because $101=64+37$. Here 64 is the square of 8 and 37 is a prime number.
+(a) Show that there are infinitely many positive integers which are special.
+(b) Show that there are infinitely many positive integers which are not special.` },
+      { topic: 'G', text: String.raw`In triangle $ABC$, $AB=2$, $BC=4$ and $CA=2\sqrt2$. $P$ is a point on the bisector of $\angle B$ such that $AP$ is perpendicular to this bisector, and $Q$ is a point on the bisector of $\angle C$ such that $AQ$ is perpendicular to this bisector. Determine the length of $PQ$.` },
+      { topic: 'A', text: String.raw`Determine the smallest positive integer $n$ for which there exist real numbers $x_1,\dots,x_n$, $1\le x_i\le 4$ for $i=1,2,\dots,n$, which satisfy the following inequalities simultaneously:
+$$x_1+x_2+\dots+x_n\ge\frac{7n}{3}$$
+$$\text{and}\quad\frac{1}{x_1}+\frac{1}{x_2}+\dots+\frac{1}{x_n}\ge\frac{2n}{3}.$$` },
+    ],
+  },
+  {
+    year: 2011, season: '2010/11', date: 'February 2, 2011',
+    source: 'https://web.archive.org/web/20110909211132/http://www.math.ualberta.ca/~ahsmc/papers/part2-11.pdf',
+    problems: [
+      { topic: 'G', text: String.raw`A cross-shaped figure is made up of five unit squares. Determine which has the larger area, the circle touching all eight outside corners of this figure, as shown in the diagram below on the left, or the square touching the same eight corners, as shown in the diagram below on the right.`,
+        fig: [{ src: 'img/2011-p1.svg', alt: 'Left: a cross of five unit squares, turned 45 degrees, inside the circle through its eight outside corners. Right: the same cross inside the square through those corners.', w: 380 }] },
+      { topic: 'A', text: String.raw`There is exactly one triple $(x,y,z)$ of real numbers such that $x^2+y^2=2z$ and $x+y+z=t$. Determine the value of $t$.` },
+      { topic: 'G', text: String.raw`On the side $BC$ of triangle $ABC$ are points $P$ and $Q$ such that $P$ is closer to $B$ than $Q$ and $\angle PAQ=\frac12\angle BAC$. $X$ and $Y$ are points on lines $AB$ and $AC$, respectively, such that $\angle XPA=\angle APQ$ and $\angle YQA=\angle AQP$. Prove that $PQ=PX+QY$.` },
+      { topic: 'A', text: String.raw`Determine all the functions $f$ from the set of integers to the set of positive integers such that $f(n-1)+f(n+1)\le 2f(n)$ for all integers $n$.` },
+      { topic: 'C', text: String.raw`Seven teams gather and each pair of teams play one of three sports, such that no set of three teams all play the same sport among themselves. A triplet of teams is said to be *diverse* if all three sports are played among themselves. What is the maximum possible number of diverse triplets among the seven teams?` },
+    ],
+  },
+  {
+    year: 2010, season: '2009/10', date: 'February 3, 2010',
+    source: 'https://web.archive.org/web/20110909211051/http://www.math.ualberta.ca/~ahsmc/papers/part2-10.pdf',
+    problems: [
+      { topic: 'N', text: String.raw`Of Melissa's ducks, $x\%$ have 11 ducklings each, $y\%$ have 5 ducklings each and the rest have 3 ducklings each. The average number of ducklings per duck is 10. Determine all possible *integer* values of $x$ and $y$.` },
+      { topic: 'A', text: String.raw`(a) Find all real numbers $t\neq 0$ such that $tx^2-(2t-1)x+(5t-1)\ge 0$ for all real numbers $x$.
+(b) Find all real numbers $t\neq 0$ such that $tx^2-(2t-1)x+(5t-1)\ge 0$ for all $x\ge 0$.` },
+      { topic: 'G', text: String.raw`Points $A$, $B$, $C$ and $D$ lie on a circle in that order, so that $AB=BC$ and $AD=BC+CD$. Determine $\angle BAD$.` },
+      { topic: 'C', text: String.raw`Let $n$ be a positive integer. A $2^n\times 2^n$ board, missing a $1\times 1$ square anywhere, is to be partitioned into rectangles whose side lengths are integral powers of 2. Determine in terms of $n$ the smallest number of rectangles among all such partitions, wherever the missing square may be.` },
+      { topic: 'N', text: String.raw`Let $f$ be a non-constant polynomial with non-negative integer coefficients.
+(a) Prove that if $M$ and $m$ are positive integers such that $M$ is divisible by $f(m)$, then $f(M+m)$ is also divisible by $f(m)$.
+(b) Prove that there exists a positive integer $n$ such that each of $f(n)$ and $f(n+1)$ is a composite number.` },
+    ],
+  },
+  {
+    year: 2009, season: '2008/09', date: 'February 2009',
+    source: 'https://web.archive.org/web/20110909211009/http://www.math.ualberta.ca/~ahsmc/papers/part2-09.pdf',
+    problems: [
+      { topic: 'A', text: String.raw`Let $w$, $x$, $y$ and $z$ be non-negative numbers whose sum is 100. Determine the maximum possible value of $wx+xy+yz$.` },
+      { topic: 'N', text: String.raw`Determine all positive integers $a$ and $b$, $a<b$, so that exactly $\frac{1}{100}$ of the consecutive integers $a^2, a^2+1, a^2+2, \dots, b^2$ are the squares of integers.` },
+      { topic: 'C', text: String.raw`A game is played on a $7\times 7$ board, initially blank. Betty Brown and Greta Green make alternate moves, with Betty going first. In each of her moves, Betty chooses any four blank squares which form a $2\times 2$ block, and paints these squares brown. In each of her moves, Greta chooses any blank square and paints it green. They take alternate turns until no more moves can be made by Betty. Then Greta paints the remaining blank squares green. Which player, if either, can guarantee to be able to paint 25 or more squares in her colour, regardless of how her opponent plays?`,
+        fig: [{ src: 'img/2009-p3.svg', alt: 'A blank 7 by 7 board', w: 170 }] },
+      { topic: 'G', text: String.raw`$A$, $B$ and $C$ are points on a circle $\Omega$ with radius 1. Three circles are drawn outside triangle $ABC$ and tangent to $\Omega$ internally. These three circles are also tangent to $BC$, $CA$ and $AB$ at their respective midpoints $D$, $E$ and $F$. If the radii of two of these three circles are $\frac23$ and $\frac2{11}$, what is the radius of the third circle?`,
+        fig: [{ src: 'img/2009-p4.png', alt: 'Triangle ABC inscribed in circle Omega, with three circles inside Omega and outside the triangle, touching BC at D, CA at E and AB at F', w: 300 }] },
+      { topic: 'N', text: String.raw`Prove that there are infinitely many positive integers $k$ such that $k^k$ can be expressed as the sum of the cubes of two positive integers.` },
+    ],
+  },
+  {
+    year: 2008, season: '2007/08', date: 'February 6, 2008',
+    source: 'https://web.archive.org/web/20110909210928/http://www.math.ualberta.ca/~ahsmc/papers/part2-08.pdf',
+    problems: [
+      { topic: 'A', text: String.raw`The function $f(n)=an+b$, where $a$ and $b$ are integers, is such that for every integer $n$, $f(3n+1)$, $f(3n)+1$ and $3f(n)+1$ are three consecutive integers in some order. Determine all such $f(n)$.` },
+      { topic: 'C', text: String.raw`In a contest, no student solved all problems. Each problem was solved by exactly three students and each pair of problems was solved by exactly one student. What is the maximum number of problems in this contest?` },
+      { topic: 'N', text: String.raw`From a jar of candies, Autumn takes $a\%$ of the candies plus $a$ more candies. Brooke takes $b\%$ of the remaining candies plus $b$ more candies. Here, $a$ and $b$ are positive integers less than 100. If Autumn and Brooke have taken the same number of candies, determine all possible values of $a$ and $b$.` },
+      { topic: 'A', text: String.raw`Let $a$, $b$, $c$ and $d$ be real numbers. The equation $x^2+ax+b=0$ has two real roots. On the other hand, the equation $(x^2-2cx+d)^2+a(x^2-2cx+d)+b=0$ has no real roots. Prove that $d^2+ad+b>c^4$.` },
+      { topic: 'G', text: String.raw`In triangle $ABC$, $AB=AC$ and $\angle A=100^\circ$. $D$ is the point on $BC$ such that $AC=DC$, and $F$ is the point on $AB$ such that $DF$ is parallel to $AC$. Determine $\angle DCF$.` },
     ],
   },
   {

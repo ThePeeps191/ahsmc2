@@ -34,7 +34,7 @@
   };
   const RANK = { solved: 3, partial: 2, unsolved: 1 };
   const IDLE = 5 * 60 * 1000; // stop counting practice time after 5 minutes without any input
-  const MISSING = ['2007/08', '2008/09', '2009/10', '2010/11', '2011/12', '2012/13', '2014/15'];
+  const ARCHIVED = '2007/08 to 2012/13 and 2014/15';
 
   /* ---------- problems ---------- */
   const PAPERS = window.AHSMC_PAPERS.slice().sort((a, b) => b.year - a.year);
@@ -119,7 +119,7 @@
   addEventListener('pagehide', clockFlush);
 
   /* ---------- text and math ---------- */
-  const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*\s$][^*$]*?)\*(?=[\s.,;:)]|$)/g, '$1<em>$2</em>');
   function fmt(text) {
     return text.trim().split(/\n\s*\n/).map(block => {
       let html = '', para = [], parts = [];
@@ -413,7 +413,7 @@
           </div>`;
         }).join('').replace('border-top:1px solid var(--line)', 'border-top:0')}
       </div>
-      <p class="small muted" style="margin-top:1rem">Not here: ${MISSING.join(', ')}. The official archive's links to these Round 2 papers are broken (its old server refuses every request), so they couldn't be copied. Round 2 papers from before 2006/07 were never in the archive.</p>
+      <p class="small muted" style="margin-top:1rem">Every Round 2 paper in the official archive is here, 2006/07 to 2025/26. The archive's links for ${ARCHIVED} point to an old University of Alberta server that no longer responds, so those papers were copied from the Internet Archive's saved copies of the same official PDFs, and their "Original PDF" links go there.</p>
     </div>`,
   });
   function mockButton(e) {
@@ -669,8 +669,8 @@
       <div class="card">
         <h2>The problems</h2>
         <p>All ${ALL.length} problems here are copied from the Round 2 papers in the <a href="https://www.ualberta.ca/en/mathematical-and-statistical-sciences/outreach/alberta-high-school-math-competition/past-questions-solutions.html" target="_blank" rel="noopener">official archive</a>, with the wording, notation and diagrams of the originals. Each problem links to its original paper. Only Round 2 is included.</p>
-        <p>Missing: ${MISSING.join(', ')}. The archive links these papers to an old University of Alberta server that now refuses every request, so they couldn't be copied. The 2014/15 "solutions" link in the archive actually holds the 2013/14 solutions.</p>
-        <p>Two small fixes: in 2013/14 Problem 1 the question sheet prints "$E = B$" where the official solutions read "$E \\neq B$", and the ≠ is used here. The diagram for 2013/14 Problem 5 appears only in the official solutions, and is taken from there. The 2021/22 Problem 5 diagram is redrawn exactly from the paper.</p>
+        <p>The archive's links for ${ARCHIVED} point to an old University of Alberta server that no longer responds, so those seven papers were copied from the Internet Archive's saved copies of the same official PDFs. Their "Original paper" links go to those copies.</p>
+        <p>Two small fixes: in 2013/14 Problem 1 the question sheet prints "$E = B$" where the official solutions read "$E \\neq B$", and the ≠ is used here. The diagram for 2013/14 Problem 5 appears only in the official solutions, and is taken from there. The diagrams for 2008/09 Problem 3, 2010/11 Problem 1 and 2021/22 Problem 5 are redrawn exactly from the papers; the others are taken from the papers themselves.</p>
         <p>The topic tags (algebra, combinatorics, geometry, number theory) are this site's own, to help you choose problems. Solutions will be added later.</p>
       </div>
       <div class="card">

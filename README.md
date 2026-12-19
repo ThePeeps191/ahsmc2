@@ -13,7 +13,7 @@ A practice site for Round 2 (Part II) of the Alberta High School Mathematics Com
 
 ## Problems
 
-65 problems from 13 papers: 2006/07, 2013/14, 2015/16 through 2025/26. The archive's Round 2 links for 2007/08 to 2012/13 and 2014/15 point to an old University of Alberta server that refuses every request, so those papers aren't included yet.
+All 100 problems from the 20 Round 2 papers in the archive, 2006/07 to 2025/26. The archive's links for 2007/08 to 2012/13 and 2014/15 point to an old University of Alberta server (`math.ualberta.ca/~ahsmc`) that no longer responds, so those seven papers were copied from the Internet Archive's saved copies of the same official PDFs.
 
 All problems are in [`data/problems.js`](data/problems.js), one entry per paper. Problem text uses `$...$` and `$$...$$` for math, a blank line between paragraphs, and lines starting `(a)`, `(b)`, ... for parts. Diagrams are in [`img/`](img).
 
@@ -21,7 +21,7 @@ Small notes on the copies:
 
 - 2013/14 #1: the question sheet prints "E = B"; the official solutions read "E ≠ B", which is used here.
 - 2013/14 #5: the diagram the problem refers to is only in the official solutions PDF, and is taken from there.
-- 2021/22 #5: the diagram is redrawn as SVG from the paper.
+- 2008/09 #3, 2010/11 #1 and 2021/22 #5: the diagrams are redrawn as SVG from the papers. The other diagrams are images taken from the papers.
 - Topic tags are this site's own.
 
 ### Adding solutions

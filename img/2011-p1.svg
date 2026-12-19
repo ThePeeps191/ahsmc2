@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 120">
+  <!-- 2010/11 Part II, Problem 1: the cross of five unit squares, with the circle (left) and the square (right) through its eight outside corners. Redrawn from the paper. -->
+  <g fill="none" stroke="#000" stroke-width="0.9">
+    <circle cx="61.76" cy="59.76" r="53.76"/>
+    <path d="M37.72 11.68L13.68 35.72M109.84 83.80L85.80 107.84M85.80 11.68L13.68 83.80M109.84 35.72L37.72 107.84M85.80 11.68L109.84 35.72M13.68 83.80L37.72 107.84M37.72 11.68L109.84 83.80M13.68 35.72L85.80 107.84"/>
+    <rect x="165.52" y="11.68" width="96.17" height="96.17"/>
+    <path d="M189.56 11.68L165.52 35.72M261.68 83.80L237.64 107.84M237.64 11.68L165.52 83.80M261.68 35.72L189.56 107.84M237.64 11.68L261.68 35.72M165.52 83.80L189.56 107.84M189.56 11.68L261.68 83.80M165.52 35.72L237.64 107.84"/>
+  </g>
+</svg>

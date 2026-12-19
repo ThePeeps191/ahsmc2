@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 230">
+  <!-- The blank 7 x 7 board from the 2008/09 Part II paper. -->
+  <g fill="none" stroke="#000" stroke-width="1.8">
+    <rect x="10" y="10" width="210" height="210"/>
+    <path d="M40 10V220M70 10V220M100 10V220M130 10V220M160 10V220M190 10V220M10 40H220M10 70H220M10 100H220M10 130H220M10 160H220M10 190H220"/>
+  </g>
+</svg>
