@@ -405,7 +405,7 @@
           const done = p.items.filter(q => rec(q.id).status === 'solved').length;
           const mocked = state.mocks.some(m => m.year === p.year);
           return `<div class="row" style="padding:.8rem 0;border-top:1px solid var(--line)">
-            <div style="min-width:150px"><a href="#/paper/${p.year}" style="font-weight:600;color:var(--ink)">${p.year}</a><div class="muted small">${p.season} · ${esc(p.date)}</div></div>
+            <div style="width:185px;flex:none"><a href="#/paper/${p.year}" style="font-weight:600;color:var(--ink)">${p.year}</a><div class="muted small">${p.season} · ${esc(p.date)}</div></div>
             ${sdots(p)}<span class="faint small">${done}/5 solved${mocked ? ' · mock done' : ''}</span>
             <span class="spacer"></span>
             <a class="btn sm" href="#/paper/${p.year}">Read</a>
